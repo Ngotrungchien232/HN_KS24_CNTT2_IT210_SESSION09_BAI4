@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Step 3</title></head>
+<body>
+<h2>Bước 3 - Xác nhận</h2>
+
+<div th:object="${shopForm}">
+    <p>Họ tên: <b th:text="*{fullName}"></b></p>
+    <p>Email: <b th:text="*{email}"></b></p>
+    <p>SĐT: <b th:text="*{phone}"></b></p>
+    <p>Tên shop: <b th:text="*{shopName}"></b></p>
+    <p>Địa chỉ: <b th:text="*{shopAddress}"></b></p>
+</div>
+
+<form method="post">
+    <button type="submit">Hoàn tất</button>
+</form>
+
+<p th:text="${message}"></p>
+</body>
+</html>
